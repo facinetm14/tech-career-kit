@@ -21,4 +21,4 @@ blank. Manual profiles are equally valid. Calibration and roadmap planning belon
 to learning sessions.
 
 Persist the files using the framework's storage rules. Name the next available
-command for their goal, e.g. /tck-start, /tck-hiring-loop, /tck-resume-screen or /tck-job-search.
+command for their goal, e.g. /tck-start, /tck-hiring-loop or /tck-resume-screen.

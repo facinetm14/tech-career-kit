@@ -1,0 +1,6 @@
+{
+  "name": "tech-career-kit",
+  "version": "0.1.0",
+  "description": "Skills for technical learning, interview practice, and CV feedback.",
+  "skills": "./skills/"
+}

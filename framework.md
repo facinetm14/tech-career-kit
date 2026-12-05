@@ -17,12 +17,11 @@ commands available in this workspace or project.
 - `/tck-export` sends a selected artefact to the destination named by the user.
 - `/tck-hiring-loop` uses a CV and a posting to simulate all hiring rounds.
 - `/tck-resume-screen` reviews a CV, optionally for a specific posting.
-- `/tck-job-search 24h` or `/tck-job-search 7j` finds recent vacancies.
 - Learning requests use `learning.md` and the learning skills. `/tck-start` opens a
   session, `/tck-status` reports progress, and `/tck-solve` gives the solution.
 
-Route a CV, vacancy search or hiring simulation directly to its skill, even
-when learning is also installed. Only a learning session needs the roadmap
+Route a CV review or hiring simulation directly to its skill, even when
+learning is also installed. Only a learning session needs the roadmap
 and progress file. For a factual question, answer directly.
 
 ## Storage

@@ -1,0 +1,13 @@
+{
+  "name": "facinetm14",
+  "owner": { "name": "facinetm14" },
+  "plugins": [
+    {
+      "name": "tech-career-kit",
+      "source": "./plugins/tech-career-kit"
+    }
+  ],
+  "metadata": {
+    "description": "Skills for technical learning, interview practice, and CV feedback."
+  }
+}
